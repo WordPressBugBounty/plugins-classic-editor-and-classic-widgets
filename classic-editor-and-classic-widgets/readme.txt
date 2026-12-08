@@ -4,8 +4,8 @@ Donate link: https://wpgrim.com/
 Tags: disable gutenberg, classic editor, classic widgets, block editor
 Requires at least: 4.9
 Requires PHP: 5.6
-Tested up to: 7.1.3
-Stable tag: 1.5.6
+Tested up to: 7.2
+Stable tag: 1.5.7
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -86,6 +86,9 @@ This section describes how to install the plugin and get it working.
 3. Please find more details on Plugin Installation in documentation
 
 == Changelog ==
+
+= 1.5.7 - 2026-12-08 =
+* WordPress 7.2 compatible
 
 = 1.5.6 - 2026-10-11 =
 * WordPress 7.1.3 compatible
